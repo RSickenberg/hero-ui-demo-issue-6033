@@ -19,7 +19,7 @@
     "@prisma/adapter-pg": "^7.2.0",
     "@prisma/client": "^7.2.0",
     "@react-aria/i18n": "3.12.13",
-    "better-auth": "1.4.6",
+    "better-auth": "1.4.9",
     "dotenv": "^17.2.3",
     "framer-motion": "^12.23.26",
     "luxon": "^3.7.2",
